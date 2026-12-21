@@ -26,8 +26,8 @@ sudo cp /etc/yum.repos.d/Rocky-Extras.repo /etc/yum.repos.d/Rocky-Extras.repo.ba
 ## 3·5手动配置阿里云镜像源
 执行以下命令替换默认源
 ```shell 
-sudo sed -e 's|^mirrorlist=|#mirrorlist=|g' \
-    -e 's|^#baseurl=http://dl.rockylinux.org/$contentdir|baseurl=https://mirrors.aliyun.com/rockylinux|g' \
+sudo sed -e 's | ^mirrorlist=|#mirrorlist=| g' \
+    -e 's | ^#baseurl=http://dl.rockylinux.org/$contentdir | baseurl=https://mirrors.aliyun.com/rockylinux | g' \
     -i.bak \
     /etc/yum.repos.d/rocky*.repo
 
