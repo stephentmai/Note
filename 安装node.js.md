@@ -8,7 +8,7 @@ npm config set registry https://registry.npmmirror.com
 ```shell
 npm config get registry
 ```
-返回https://registry.npmmirror.com即表示成功
+返回 https://registry.npmmirror.com 即表示成功
 
 npm国内下载镜像汇总：
 npm官方原始镜像: https://registry.npmjs.org/
